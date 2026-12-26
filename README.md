@@ -109,10 +109,11 @@ One finding worth stating: adding operators would not move the number. All four 
 
 | Path | What it is |
 | --- | --- |
-| `Pepsico_DEPI_Project_v2.pbix` | The Power BI report and data model |
+| `Pepsico.pbix` | The Power BI report and data model |
 | `presentation/PepsiCo_Motion.pptx` | The team presentation, 42 slides |
 | `presentation/PepsiCo_Motion.pdf` | The same deck as PDF, for reading without PowerPoint |
-| `video/pepsico-downtime-walkthrough.mp4` | A 2.5-minute recorded walkthrough of the deck |
+| `video/pepsico-downtime-walkthrough.mp4` | A 2.5-minute recorded walkthrough of the team deck |
+| `video/dashboard-walkthrough.mp4` | A 1:52 screen recording of the dashboard itself, page by page, in Power BI Desktop |
 | `screenshots/` | The five report pages, the dashboard cover and the model view |
 
 **Opening the report:** the `.pbix` needs Power BI Desktop, which is free. Open the file and the report pages, the model and the Power Query steps are all there. The animated page backgrounds are stored inside the file, so it is about 31 MB.
